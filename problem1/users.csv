@@ -1,0 +1,13 @@
+name,email,role
+Aarav Mehta,aarav.mehta@example.com,Security Analyst
+Diya Kulkarni,diya.kulkarni@example.com,ML Engineer
+Rohan Verma,rohan.verma@example.com,Platform Engineer
+Ananya Iyer,ananya.iyer@example.com,Cloud Architect
+Kabir Nair,kabir.nair@example.com,SOC Engineer
+Sneha Reddy,sneha.reddy@example.com,Data Scientist
+Vikram Joshi,vikram.joshi@example.com,Backend Developer
+Meera Sharma,meera.sharma@example.com,DevSecOps Engineer
+Arjun Kapoor,arjun.kapoor@example.com,Research Intern
+Priya Menon,priya.menon@example.com,Product Security
+Aarav Mehta,aarav.mehta@example.com,Security Analyst
+Invalid User,not-a-valid-email,Test Account
